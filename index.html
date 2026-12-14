@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10153F">
+<meta name="color-scheme" content="light">
+<title>砮幻 学習</title>
+<style>
+@font-face{font-family:"Nougaen";src:url(data:font/woff2;base64,d09GMgABAAAAABPsAAoAAAAALtQAABOfAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAgXwKzxDBUQE2AiQDegt2AAQgBYJ0B4RWG+omUZRQWh7AlwfckCGekdmIqgbE/NruejiATGYMt7+s/yh5O0KS2eFpm//eHeB27CuwxgZ15fbFBgttTCIVDEAPC4MBa/POFQ7hrJV3wKLd70q/b638NR2s2nXTXUdIOgO99F6Hj4y5s9ERHlCSZVQ2IUjWcvYeCApCVZExgI4gvqqqGo1rfI17YyskOvT5dFrzZySjLAPLjhki8WKAefcQKyAoGuAuufKKBl8PXBFB2K5N0izDHANJIyuIrAl2t18V8N+3ytHU/m9qSUey/622FnipHZDOw+B49MejsUeyd9e5la+Uhkodef2epW1y6jaUWlGYN61WlEUplbADLADQAE6i02IpNzbV03QDii9fw7LBNU372wQREQG9+/+IAI3fxA/YWIr4Eu8hS0DInkmvGPL9/+0AnCxA69CQxEJYKLkGWXi2s3whczVFlnX2ZUhZ2TkN8trjM/ADrIMfnkNUVEtNtIXuphPIYeQoEkAX0AvoHR9g/+8hm9HW6LrkLgL+Lfr2pRdfeP65Z4bn/xvj1ZiJvf++xAs8w9Nc5QxLnGbRKZ90T9KNBCoaZKydHC2smPNm3k3diiUIWLrIKdGlkDtRq78LzGQU2lp/BHGoQ+Y/UhbcPVXmTglxuxAT4oLJKVzvRcYs6YkMNHeht8B9sDWzX16fzkpxQj9Dq7k3tZ/GsazlV7vSWqNUFaU+gcXVjNE4Vm0MNdbZtVVfS9vhV8Doq9wjr8Ox1/RHXp0cJ/OtP3T618vZlLycERR8EQV6+XfwJZ3DPVv26ONfId+2dvv91+2WLdBzVj4zBeonffccPX3c45JUJBIwmAoUilh+B+lVzXDgDSv3BVtVxX3zhfQJLy4ije/vdSiixqFQHYR8U+e08a3XAxo8SSryY+E3T/fe07R6WC84F95URbBZDgYtGsU2Ij6OIyENqGIXWZfOQ8YTIzjOhh9pcKMbpHPNcQsqQahj0SgKPDDzvDiQlstU6ZM9UpaxPdsvbiZrLr0RDDaass/PbKEwqoBBRkQ9BglAXaMPncmLvBbJxi6ihgjSYrYeOlAvU3d0t+tA2qXhgk4yOAjufPx4pzXMnSWrKKvVya4kUriWnCQfmz4HvL/hMJ6NzbxShkzKYVR5tsqm9DmaikVqvND4nH6S4qY16ztQ117QR9ERa68jIMqHxxPp8jhRVPc43fq9OmiYTt+o6lzDgOOA1J4mq1e87kQRaZWY5x5jadTOV8JnFBU0K9WGW+tK49Vl+9Mo4NLCv46sj5U94lJZVeOoPeJ5Ct6+FZrASpfvAwJAKFd2aY1EBNSFRAHxRGaS9HuAeioL5pLL9BA3rOFRloNAVOWpgsU+RPwEMuJqBF46jRexdHsi4Bi9bBHPwm4+/HWK1enWq2+V/R6z/9IP/1l+9+/gg9OFF7fSoIUjTmwg5FEP6ODdEZEk0XbbiaAUAB8JyYYwnYQyjRBSYGBnpkqvDnqB+joLagdE7cRU5zqZ44pjw0nXBtFhx2I4MwO2uBDFx5Fa0L/zfoLBo1LDsMLTpPTaa9QVw+iFmEFDlKQRq1GN93rDMyH24ZLhOWyOIUOy4ewpOkUR1SsHz2ldi+l1A6W4wBvlKl0nSgMk1jIqOsMhkAJIALHC0pnV26odDc2KXYQZHyKnIYIR2IbgD7s5fVUzh1ZhwBuGrY4aq0YlVmlR5oY+hBsZIyKZVOmJYlp9uGWxlFvn1tp6OyyE7d8GhTISRsKHynqxCzXiv8OMobXiEoSowe2jic12os/s6uAelxgwWwiRVlMTg2Zvh3TbRL/ZvBHNu60tRBqsgR7SZfXVkSbSTOqNbqOXNLa15ig3DGUILlRLBcDIfQcIMmF9jQxC6fOqs+I2ES4uAGLpMK7dJiB0vASJHs5vRrEvWnmypHq98uOItTXNYXyqvPRAc8HoXpmyGK62H6bE2f1NNCcRUvHcpj53aFokkoDf0BVdCwSO+L1rI13frGZdlyFJEKoi7RsPsfUVIyo9aP3tPl5jQPYX9dJbMtQAPxiMnuUc/giHxN8X4mrciA1s+LUIWsHLvoebnKCiQBJDHHcj2c8SDYouME9iRzTVvr7HLHqLhgyy3pUWnJUA5DgCReg9/ptaB1vJ88FACfvy4kDgFI+z13X13HPrzT33dvn33nxrvAdQbRKJ/mTj9h+p8pIqMzihTFCNqt6g76uzJVaL8weqczctJkbv2XTRlO0Bpzk9drriVN8EKL+9Wmqu7N7jGk5r4tOWdcr16VPK6oqS2qry6qbaoj9y8vpkxblJ3ov675TRKVt9Nl1B/izYcf3c3ufXPo+/YFAazqvOCyygaVaq+u1aTQscecYHh3ePODc1Ri91VDes2zas0tfWqfRVyXKegIBDeXJDY73clGe+qb7R5k3vdsMHHyaqtKOcsV016ds2useG+vsnzd3Oe2++MPWEK/FbkDsjt7x9Wv+cRwz+VMnKakrlZQqZbEAhLy2rObq5Uaot0ndZm5u7rPoi6WLj/aWWSrzXabf3OvHKMkvcubwrOTnv5eW/bwFNVeM3HZ6CPeao3paeHOy859bzA6OFIrY3yI31xoanBoZ9oezEE2a+Y8IeXCb8FvPEj8QcuwNTrJJhhgmSRgX2cV4ZpB8WHyQjfhKHVOg7+m7L9PFpYB7TuKJkXumddOoU876KHhaiQapNBTkl0JqM4/vC8qtFV4HlCvvMTVD0JzRFOKSYyzoRFO+8b1cDQ7HWS+ldW7kg/rkuEvUdRDmCtAJALuAjyYuUSOb3hawlH2WPiW6HgD8vdNPWVbW1qUdJZrePUV8j/7w4mOXgnEPB1ZKPTphMrniuMYKak45x/Ev+v+udrEOaWoLlFTH4mJc4P145MC7NJiVPnmvsaCKDg0Jd1gaafiwh+bNOZ3A095qdjW1yyeMpok4hlRZFj9tpp/CxRmrfS2113yOCjfR7LsBNYyhSmQ5ATVVEZSCc2I992Os/JPCKPGXuCdd1/6i/IyyJJJ3l8QuYB/NwCnoOyyUehxSTzCuEUP9Ek2yHnofJqVlip00OrozlY70ilN01F6JvorzfZdVsweKjDneAWWJ+UAi51qqHYrhhAh+9/zZn/1GgniM7TxZe+HRuCsxfiCriS/6KW4E9wjQT8XYP/sA/q9sbYegw6VBwDS7K2sLXKueNnskQFpr0GMMqMF+/diVWeheXmxmfvLSI6ZhWLaHMCF0vj+nJi5Yra6cYrbrdSHd9NH2IuhWe5f9JkPxK8a+5lCzLJ1sv5fwqruKT4Cw4A26hhkX00Ni4Sw0l+F2X6eAsrhBi1ipJzdAfiKzDcBwG4BjSztZy/tmXHyWmejdtdMas6y6nxPgvA9dz5MysVrzcx+Fc+5FYOxs5ExkGpY2Y/Hu9BRucsco1B4lHX1LxWWG2S8dgAI5D137yh9wZijRJMWkMnwvQq3i/wUzM3zI+PkR7VTxeqDGvRxcM99iGWmzV6x+l0xHCqMCw8RWyIvXt3Dx3d0fo7+iI+yjf9Sb/3zBv4R3YJ9giJuyKryR9m7tlzUsFlgMUbhKmbW5ekonmyGKaWyI04QTPxWvawr08sqUGJ4LcmaDHIc37io9KqcMTnOEGCbxmC1A9gftER1NrC6PcteLalPbVwNgL6Pr/MYdSBe/yE8lp+ULxkTxp66FMbZV03XpT+w/IfdpAsrsNgV+U47SlTjHOGFHu+DjVj8cB9VrRjAiULqu14POdyjZ2JTS9A9iTW67mX/VtoTvAdvWx6/lAvW/r+1ynvI593Pr/FZ6OI/m8Mn7RlbnAMkORJkJYvtJFYm7M5k8cDpCLBY8s1aWAayNt+coCXZ/NkqKM/k7/Yj1PdLFPlqf+V1TbVF1eW1VSoaxuSFeuX7dFN/HTbtnj6q4sNYOaF7P4jsG+ZVVz81rhLz1D9fKqFnuZ3ZFuGD4Tcej1eMtq7oDovdNR1DhtzgKn+hdE5zLPSm6R3FR6nb3Mr51RhUojZbNZ85mHxHsE0/AYOoa4iD10xKAqqUIaN9Cww9bzL6JMqqMKeqJnDxcdQ44hPsFe8cFf+CzmSiOlYSUjX2Yvy6/Lb5bcIjmTeU60KDrBPwX9IASCYBbOARLxoIsakMuKjKPU6bPUsExxeCgJZhEKBgEDl+Bp/ol8+ZHppfHg5M7Ozopskd+flwc7O92TgXG/74hDZ9dYO9qV/L6q1GptRXWPc2BIY9dVVqamBIOBYKE4VKW1a4YH+nuqKzUatUoZxdnbs6q2gJCYwIMcId8fOuDiU+A2+MQbX3z++mePBAdZcGCou7m/1amUy5tKtjeaScFDRDgKE/XEufPnJutbWkwmQ1dlmSRpdnT5oY9f/uSTV165GQR4Q7SF+R3D4cr7AD8Bv8Bfys/IR0kfsj5gPzgYclFlc6IF0S7BYbgX+2BmYqlNG1CPIjTQQ+IT7vNApG1eiG00hdotsiMu4hIuQwkV95H2ZORDgU+wT3Q4a8FORRhmecVL8k+SfuP9jvyR/sEv4RtvnNkJpm4PCCpgjurPsKECEeXAP7WPF58uBpZ1n1ef+Da+r7nz8Wl6kcY8ZfqxOynUJwOdkiQ3G/RHkkzQGK3QUVoNAzyUADBeWM2I7896pvwNzW/Wn9tBxhZ16MuV5L16M5V7/8RO7+H9Yy67riJ3XSRO3rnR3H9gZOQYHLkRWMKyWd9vsWwOHH0NpCEesIg2yY4pWmgjXX6G1MtE5mHJUC08lmvY5aaC1gflL6AfoD/ojwLxu8mLy4PtDOVxbMWkMZwI04MIDa/DF18qv5T7wjKmAhJyOAXRk0q10s3mLNewmC39FgswR0Ow8sDICNwGgFOKd08LOcnhTJbLy7o7J8ZDygdYMfQ3BTAA8uOLZzSqr4VkiF7BIw8e+uOPPozmEut6bGDh+TF/ypzSYIXNGlQYjYqg1RavTuPY/6BKB/D38WdZSWOsTHWsoAsEQoGWYLIv4+c+Y/x+5rNz+OVsBrYQCiG+H6EBebTMYtQJcrxFsYsI0AxFGrdi0iNUPk5O0PQEiedPUUKsZvaPRexStMaCHzbH7hXEPUy6t8VEPfTLpzCgiubREo3SOOkYGgQ+yYd9X4Kidxd01hFkMyduPLWdk9hFV33KdHHq1odnfmQNS4/Un9GQPH+i35a7PuwkL2YhMf6Yo9a8lBKtmIOdtmOuhZkwFp5ZcB2zdVZIs8XCF2soVhe/geNNJ2x2zYv3Y1mDdvu0a3EmhIVmFl3Tif4KGTZ+vmYWxecLXE5dHez33/PlLzxhGAhLvr++XP4yPLm3LVEYaYtI6de6/dtqWCv5KBcNlUOqqgxWaNUu1ZgSU96ncqm1KSf7naqmNHneqa3nYgtLIU1RWzUaS6Oh7VK7ZFR1D+T28eDpoE9UBf3rsHw2mSOXUirXUTYI+w89y0qsPUqYL4cxIFLxsau6fStI6d5rrUCGBZ/vxDZx695ubgH25g2nEladGnYQVYY7RZp0ZqDrnxsgu607XOlb3NUxzyzDDRFeRdMzvLfCS4S4zKxH8aWKoR37Ky7rHc6jc2v1S4DtLZqot/b+0v5fZxh8+9n2RelkzCTwHrx1HtuBF754WVDUYfzNt4R/eOB7dE37lfbLMkwyT8aXrxphPlaC512Wgqpe55o1No7nEQohn0evjL4uvMy/xZZD0gezegusmop+GWc7Syy5RLq/6ck5uAMdeHS9khrcEfYDHzz4lnLK6fqpXdHCRzj0KQLzRtfYFd8R3oorMMzavOwOCg6mHZiCoXp4r6UKvWUe5ki1cfzpLdfPbSly4rgTkE9bT3SzVPiGdROk71EQsxo8/TjeK3GkB3ELgj7Fmdo1r3hk/R0/auEjYr6KO8EpZ+sPRnT56MU3XY4MT0GWtNUKWU/u5Lb/e+P4U/PCkvzjv2vQB289n6lj33Yu2wqCbr76Yp7xHoK82x2pfEI6oOdKKs6HDxkV7KqgeKWOneZbVWBrlInYjtg8Tlj/IJtjXvEggof47sCMhBkncEFnV43isKiWI00gGByPvWF4DGMNm2yYNlicYSPSjMEXbpr0KaSrRwy1HEjTjyEftPh6BrTz2yzuRElt+kFy5Qp+ddSRjOmjObWxq4rEscYeKfJWU+EJ4MNGBSy/4jYI4ENGkClACMp44yJQKPgyd8L6ExvbYgr/XoGynwE2fJ7I+/r6kQX/t/oIeRUAgEJa4m8TycMvhUXAsHoh0eoSgL+o5upXRSZLvNy4mGfriQk0VyuNGs+DZsaomK9syoaaNK7idpa8LMsUs6TyMTIkaDVssmYVRQQKarLBpG2lsRTZTHmOk/kHmCtAFMtWmZO6DYri9wYCUSegVos+gSVG8glsXBmSU5MF6naYdi6LVpsMBIwnoNJ0ncCS4OgJbOtclBw76IHGATfe0en8l8b4B/9/x00naXXQ/LcdHVkL2x8XNBrghuvQyUl9knjO6Ausj0o6qd0RiR0yKKX+pqeiS7eNxtnuwraPFfmNNT9eNCgYOPCwwQ4HnHDBDQEeiPDCBz8CCCKEMCKIIoY4JCSQRA9SSCODLHLIo4AiSiijgipqqKOB5lbq7XTQRS9kKFChQYcB0377Dd0ZGXLnGrrQCzIooIIGOhhJs1nrBQU00MEAE/qgHwZgMDnUrHdABgVU0EBP9rlDdWqYx1KJ0p9cE6f62izLVLsJFDCT/a6eLjNkgL7kQKPZ25VlGk190mw/5CsziCfoQi/IoIAKGuhggJnpAwAA) format("woff2");font-display:swap}
+.nu-font{font-family:"Nougaen",sans-serif}
+button.nu-font{font-family:"Nougaen",sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:#10153F;color:#F5F1E3;font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;min-height:100dvh}
+button{-webkit-tap-highlight-color:transparent}
+.site-head{max-width:520px;margin:0 auto;padding:18px 16px 12px;display:flex;align-items:baseline;gap:10px}
+.site-head h1{font-size:20px;margin:0;color:#D4AF37;letter-spacing:.08em;font-weight:800}
+.site-head .sub{font-size:12px;color:#B9BDE0}
+#app{max-width:520px;margin:0 auto;padding:0 12px 28px}
+.duo-wrap{margin:-22px -18px -24px;min-height:calc(100% + 46px);background:#fff;color:#3c3c3c;padding:16px 16px 34px;font-family:"Hiragino Maru Gothic ProN","M PLUS Rounded 1c","Hiragino Sans",system-ui,sans-serif}
+.duo-stats{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-weight:800;font-size:15px;padding:2px 2px 12px}
+.duo-stat-xp{color:#ffc800}.duo-stat-gem{color:#1cb0f6}.duo-stat-heart{color:#ff4b4b}
+.duo-heart-note{display:block;font-size:10px;color:#afafaf;font-weight:700}
+.duo-prac{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
+.duo-prac-btn{border:2px solid #e5e5e5;border-bottom:4px solid #e5e5e5;background:#fff;color:#4b4b4b;border-radius:16px;padding:12px 8px;font-size:15px;font-weight:800;cursor:pointer;font-family:inherit}
+.duo-prac-btn:active{transform:translateY(2px);border-bottom-width:2px}
+.duo-prac-note{display:block;font-size:11px;color:#afafaf;font-weight:700;margin-top:2px}
+.duo-unit{margin-bottom:26px}
+.duo-unit-head{border-radius:18px;padding:14px 18px;color:#fff;margin-bottom:16px}
+.duo-unit-sub{font-size:12px;font-weight:800;opacity:.85;letter-spacing:.06em}
+.duo-unit-name{font-size:22px;font-weight:800}
+.duo-unit-prog{font-size:12px;font-weight:700;opacity:.9;margin-top:2px}
+.duo-nodes{display:flex;flex-direction:column;align-items:center;gap:14px}
+.duo-node-wrap{position:relative;display:flex;justify-content:center}
+.duo-node{width:70px;height:62px;border:none;border-radius:50%;background:var(--uc);color:#fff;font-size:26px;font-weight:800;cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.22);font-family:inherit}
+.duo-node:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.22)}
+.duo-node.lock{background:#e5e5e5;color:#afafaf;box-shadow:0 6px 0 #cfcfcf;cursor:default;font-size:22px}
+.duo-node.done{color:#fff}
+.duo-node.cur{animation:duoBob .55s ease-in-out infinite alternate}
+@keyframes duoBob{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+.duo-bubble{position:absolute;top:-24px;left:50%;transform:translateX(-50%);background:#fff;color:#58cc02;border:2px solid #e5e5e5;border-radius:12px;padding:3px 10px;font-size:12px;font-weight:800;white-space:nowrap;z-index:2;animation:duoBob .55s ease-in-out infinite alternate}
+.duo-top{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.duo-quit{border:none;background:none;color:#afafaf;font-size:20px;font-weight:800;cursor:pointer;padding:4px;font-family:inherit}
+.duo-bar{flex:1;height:16px;background:#e5e5e5;border-radius:999px;overflow:hidden}
+.duo-bar-fill{height:100%;background:#58cc02;border-radius:999px;transition:width .35s ease}
+.duo-q-label{font-size:19px;font-weight:800;color:#3c3c3c;margin-bottom:14px}
+.duo-q-word{font-size:46px;text-align:center;padding:20px 8px 6px;line-height:1.35;color:#3c3c3c}
+.duo-q-word-ja{font-size:30px;text-align:center;padding:24px 8px;font-weight:800;color:#3c3c3c}
+.duo-q-read{text-align:center;color:#777;font-size:15px;margin-bottom:8px}
+.duo-opts{display:grid;gap:10px;margin-top:14px}
+.duo-opt{padding:15px 14px;border:2px solid #e5e5e5;border-bottom:4px solid #e5e5e5;border-radius:16px;background:#fff;color:#4b4b4b;font-size:17px;text-align:left;cursor:pointer;width:100%;font-family:inherit;font-weight:600}
+.duo-opt.sel{border-color:#84d8ff;background:#ddf4ff;color:#1899d6}
+.duo-opt.good{border-color:#58cc02;background:#d7ffb8;color:#58a700}
+.duo-opt.bad{border-color:#ff4b4b;background:#ffdfe0;color:#ea2b2b}
+.duo-opt.dim{opacity:.45}
+.duo-opt-nu{font-size:21px}
+.duo-check{display:block;width:100%;margin-top:22px;padding:15px;border:none;border-radius:16px;background:#58cc02;color:#fff;font-size:17px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #46a302;font-family:inherit;letter-spacing:.04em}
+.duo-check:active{transform:translateY(3px);box-shadow:0 1px 0 #46a302}
+.duo-check:disabled{background:#e5e5e5;color:#afafaf;box-shadow:0 4px 0 #cfcfcf;cursor:default;transform:none}
+.duo-check.ng{background:#ff4b4b;box-shadow:0 4px 0 #d33131}
+.duo-check.ng:active{box-shadow:0 1px 0 #d33131}
+.duo-check.ghost{background:#fff;color:#1cb0f6;border:2px solid #e5e5e5;box-shadow:0 4px 0 #e5e5e5}
+.duo-fb{margin-top:22px;border-radius:18px;padding:16px;animation:duoUp .25s ease}
+.duo-fb.ok{background:#d7ffb8;color:#58a700}
+.duo-fb.ng{background:#ffdfe0;color:#ea2b2b}
+@keyframes duoUp{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+.duo-fb-row{display:flex;gap:12px;align-items:flex-start}
+.duo-mascot{font-size:38px;line-height:1}
+.duo-fb-title{font-size:20px;font-weight:800}
+.duo-fb-sub{font-size:13px;font-weight:700;opacity:.8}
+.duo-fb-detail{font-size:15px;font-weight:600;margin-top:4px;color:#3c3c3c}
+.duo-match{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duo-mcol{display:grid;gap:10px;align-content:start}
+.duo-mt{padding:13px 8px;border:2px solid #e5e5e5;border-bottom:4px solid #e5e5e5;border-radius:14px;background:#fff;color:#4b4b4b;font-size:16px;cursor:pointer;font-family:inherit;font-weight:600;min-height:52px}
+.duo-mt.sel{border-color:#84d8ff;background:#ddf4ff;color:#1899d6}
+.duo-mt.done{border-color:#a5ed6e;background:#d7ffb8;color:#58a700;opacity:.75;cursor:default}
+.duo-mt.flash{border-color:#ff4b4b;background:#ffdfe0;color:#ea2b2b}
+.duo-prac3{grid-template-columns:1fr 1fr 1fr}
+.duo-write-board{position:relative;width:100%;max-width:340px;margin:14px auto 0;aspect-ratio:1/1;border:2px solid #e5e5e5;border-bottom:5px solid #e5e5e5;border-radius:20px;background:#fff;overflow:hidden}
+.duo-write-hintg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:200px;color:#e5e5e5;pointer-events:none;line-height:1}
+.duo-write-canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.duo-write-prompt{text-align:center;font-size:34px;font-weight:800;color:#3c3c3c;margin-top:6px}
+.duo-write-sub{text-align:center;color:#afafaf;font-size:13px;font-weight:700;margin-top:2px}
+.duo-write-btns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;max-width:340px;margin:14px auto 0}
+.duo-write-cands{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;max-width:340px;margin:14px auto 0}
+.duo-write-cand{border:2px solid #e5e5e5;border-bottom:4px solid #e5e5e5;border-radius:16px;background:#fff;padding:10px 4px;text-align:center;font-family:inherit;cursor:pointer;color:#4b4b4b}
+.duo-write-cand.top{border-color:#58cc02;background:#d7ffb8}
+.duo-write-cand .g{font-size:40px;line-height:1.2;display:block}
+.duo-write-cand .r{font-size:13px;font-weight:800;display:block}
+.duo-write-cand .sc{font-size:11px;color:#afafaf;font-weight:700;display:block}
+.duo-write-words{max-width:340px;margin:12px auto 0;font-size:14px;color:#4b4b4b;line-height:1.8}
+.duo-speak{display:block;margin:10px auto 0;border:2px solid #e5e5e5;border-bottom:4px solid #e5e5e5;background:#fff;border-radius:999px;width:54px;height:40px;font-size:19px;cursor:pointer}
+.duo-speak:active{transform:translateY(2px);border-bottom-width:2px}
+.duo-speak.sm{display:inline-block;margin:0 0 0 8px;width:40px;height:30px;font-size:14px;vertical-align:middle}
+.duo-result{text-align:center;padding-top:34px}
+.duo-mascot-big{font-size:76px;line-height:1.1}
+.duo-result-title{font-size:26px;font-weight:800;margin:10px 0 20px;color:#3c3c3c}
+.duo-cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+.duo-card{border:2px solid #e5e5e5;border-radius:16px;padding:10px 4px}
+.duo-card-label{font-size:11px;font-weight:800;letter-spacing:.05em;color:#afafaf}
+.duo-card-val{font-size:22px;font-weight:800}
+.duo-card.xp .duo-card-val{color:#ffc800}
+.duo-card.acc .duo-card-val{color:#58cc02}
+.duo-card.combo .duo-card-val{color:#1cb0f6}
+.duo-gems{font-weight:800;color:#1cb0f6;font-size:16px}
+.duo-out-text{color:#777;font-weight:600;line-height:1.7;margin-bottom:8px}
+.duo-flash{display:block;width:100%;border:2px solid #e5e5e5;border-bottom:5px solid #e5e5e5;border-radius:20px;background:#fff;padding:30px 14px;cursor:pointer;font-family:inherit;color:#3c3c3c}
+.duo-flash-word{font-size:42px;line-height:1.35}
+.duo-flash-back{font-size:17px;margin-top:10px;line-height:1.7;color:#4b4b4b}
+.duo-flash-hint{color:#afafaf;font-size:12px;margin-top:10px;font-weight:700}
+.duo-card-count{font-weight:800;color:#777}
+.duo-card-cat{margin-left:auto;color:#afafaf;font-size:13px;font-weight:700}
+.duo-card-btns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:16px}
+/* standalone overrides: ISの #app 内ブリード用マージンを解除し、白画面をカードとして置く */
+.duo-wrap{margin:0;min-height:0;border-radius:22px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+@media(max-width:480px){.duo-prac3{grid-template-columns:1fr 1fr 1fr}.duo-prac-btn{font-size:13px;padding:10px 4px}}
+</style>
+</head>
+<body>
+<header class="site-head"><h1>砮幻 学習</h1><span class="sub">NougÆn</span></header>
+<main id="app"></main>
+<script>
+"use strict";
+function esc(value){return String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+const STRINGS_JA={"duoAccuracy": "正解率", "duoAnswer": "こたえ", "duoCards": "フラッシュカード", "duoCheck": "チェック", "duoCombo": "連続正解", "duoComplete": "レッスン完了！", "duoContinue": "つづける", "duoCorrect": "正解！", "duoGems": "ジェム", "duoLesson": "レッスン", "duoMatch": "ペアをそろえよう", "duoMeanQ": "この言葉の意味は？", "duoMin": "分", "duoNextHeart": "つぎのハートまで約", "duoNextLesson": "つぎのレッスン", "duoOutText": "まちがえるとハートが1つ減る。30分で1つ回復するよ", "duoOutTitle": "ハートがなくなった", "duoPath": "パスにもどる", "duoPerfect": "パーフェクト！", "duoPractice": "ランダム練習", "duoPracticeNote": "クリアでハート+1", "duoReadQ": "この言葉の読みは？", "duoScriptQ": "砮文字ではどれ？", "duoStart": "スタート", "duoUnit": "ユニット", "duoWrite": "書く練習", "duoWriteCheck": "認識する", "duoWriteClear": "消す", "duoWriteFree": "自由に書く", "duoWriteFreeQ": "好きな字を書いてみよう", "duoWriteHint": "お手本", "duoWriteNext": "つぎのお題", "duoWriteQ": "この読みの字を書こう", "duoWriteWords": "この字で始まる単語", "duoWrong": "ざんねん…", "studyNextCard": "次へ", "studyPrev": "前へ", "studyShuffle": "シャッフル", "studyTapCard": "タップで答えを見る"};
+const t=key=>STRINGS_JA[key]??key;
+const DICT=[["Djois","dʒɔɪs","する","動詞","dʒɔis"],["Stæsth","stæθ","行く","動詞","\ue004"],["Nostæsthkerka","nɔstæθkəɹkə","止まる","動詞","\ue008\ue004\ue000"],["Stæsthkerka","stæθkəɹkə","動く","動詞","\ue004\ue000"],["Jihmi","dʒihmi","見る","動詞","dʒihmi"],["Ðjaurtch","ðʒɑuɹtʃ","食べる","動詞","ðʒɑuɹtʃ"],["Đjaurtchænk","ðʒɑuɹtʃɛŋk","飲む","動詞","ðʒɑuɹtʃɛŋk"],["Kæoger","kæɔgəɹ","持つ","動詞","kæɔgəɹ"],["Auvorth","ɑuvəɹθ","言う","動詞","\ue001əɹθ"],["Auvorthen","ɑuvəɹθɛn","叫ぶ","動詞","\ue001əɹθɛn"],["Gangkerka","gɑŋkəɹkə","知る","動詞","gɑŋ\ue000"],["Tekæthey","tɛkæθeɪ","与える","動詞","\ue007\ue00a"],["Kækosthey","kækɔθeɪ","受け取る","動詞","kækɔ\ue00a"],["Kæosth","kæɔsθ","取る","動詞","kæɔsθ"],["Kerkæosth","kəɹkæɔsθ","選ぶ","動詞","kəɹkæɔsθ"],["Jaengop","jæŋɔp","聞く","動詞","jæŋɔp"],["Auvnop","ɑuvnɔp","会話する","動詞","\ue001\ue005"],["Jihkerka","dʒihkəɹkə","読む","動詞","dʒih\ue000"],["Auvkerka","ɑuvkəɹkə","書く","動詞","\ue001\ue000"],["Kerka","kəɹkə","考える","動詞","\ue000"],["Upkerka","ʊpkəɹkə","思う","動詞","ʊp\ue000"],["Gangupkerka","gɑŋʊpkəɹkə","理解する","動詞","gɑŋʊp\ue000"],["Auvgangkerka","ɑuvgɑŋkəɹkə","教える","動詞","\ue001gɑŋ\ue000"],["Jaengangkerka","jæŋgɑŋkəɹkə","学ぶ・覚える","動詞","jæŋgɑŋ\ue000"],["Jaengangkerkaunðus","jæŋgɑŋkəɹkɑunðus","忘れる","動詞","jæŋgɑŋkəɹkɑunðus"],["Auvkæokerka","ɑuvkæɔkəɹkə","作る","動詞","\ue001kæɔ\ue000"],["Unðus","unðus","使う","動詞","unðus"],["Auvnoso","ɑuvnɔsɔ","住む","動詞","\ue001nɔsɔ"],["Auvnosokerka","ɑuvnɔsɔkəɹkə","寝る","動詞","\ue001nɔsɔ\ue000"],["Kanoðus","kɑnɔðus","買う","動詞","kɑnɔðus"],["Kanopsth","kɑnɔpsθ","売る","動詞","kɑ\ue005sθ"],["Kækostekæthey","kækɔstɛkæθeɪ","借りる","動詞","kækɔs\ue007\ue00a"],["Tekækækosthey","tɛkækækɔsθeɪ","貸す","動詞","\ue007kækɔs\ue00a"],["Tekænop","tɛkænɔp","返す","動詞","\ue007\ue005"],["Jihnop","dʒihnɔp","受信する","動詞","dʒih\ue005"],["Auvkerkaorth","ɑuvkəɹkɑɔɹθ","送信する","動詞","\ue001kəɹkɑɔɹθ"],["Kerkaauvkerka","kəɹkɑuvkəɹkə","変える","動詞","kəɹk\ue001\ue000"],["Stæsthauvokerka","stæθɑuvkæɔkəɹkə","開く","動詞","\ue004\ue001kæɔ\ue000"],["Stæsthtekænopthauvokerka","stæθtɛkænɔpθɑuvkæɔkəɹkə","閉じる","動詞","\ue004\ue007\ue005θ\ue001kæɔ\ue000"],["Auvnostæsth","ɑuvnɔstæθ","待つ","動詞","\ue001nɔ\ue004"],["Stæsthtekænop","stæθtɛkænɔp","戻る","動詞","\ue004\ue007\ue005"],["Jihmikerka","dʒihmikəɹkə","探す","動詞","dʒihmi\ue000"],["Auvjihmikerka","ɑuvdʒihmikəɹkə","見つける","動詞","\ue001dʒihmi\ue000"],["Stæsthkætheykerka","stæθkæθeɪkəɹkə","助ける","動詞","\ue004kæ\ue00a\ue000"],["Auvtekænopkerka","ɑuvtɛkænɔpkəɹkə","直す","動詞","\ue001\ue007\ue005\ue000"],["Unðustekænop","unðustɛkænɔp","壊す","動詞","unðus\ue007\ue005"],["Unðusstæsthtekænopthauvokerka","unðusstæθtɛkænɔpθɑuvkəɹkə","置く","動詞","unðus\ue004\ue007\ue005θ\ue001\ue000"],["Sazarauvtekænopkerka","sɑzɑɹɑuvtɛkænɔpkəɹkə","洗う","動詞","sɑzɑɹ\ue001\ue007\ue005\ue000"],["Auvstæsthkerka","ɑuvstæθkəɹkə","生きる","動詞","\ue001\ue004\ue000"],["Aursðey","ɑuɹsðeɪ","である","形容詞","ɑuɹsðɛi"],["Gangupsosakerka","gɑŋʊpsɔsɑkəɹkə","難しい","形容詞","gɑŋʊpsɔsɑ\ue000"],["Gangupjæfkerka","gɑŋʊpdʒæfkəɹkə","上手","形容詞","gɑŋʊpdʒæf\ue000"],["Auvtekæthey","ɑuvtɛkæθeɪ","新しい","形容詞","\ue001\ue007\ue00a"],["Noauvtekæthey","nɔɑuvtɛkæθeɪ","古い","形容詞","\ue008\ue001\ue007\ue00a"],["Auvtekætheystæsth","ɑuvtɛkæθeɪstæθ","早い","形容詞","\ue001\ue007\ue00a\ue004"],["Boug","bɔʊg","大きい","形容詞","bɔug"],["Chuaeul","tʃuæul","小さい","形容詞","tʃuæul"],["Gut","gʊt","良い","形容詞","gʊt"],["Bat","bæt","悪い","形容詞","bæt"],["Læ","læ","0","数字","\ue003"],["Wonæy","wɔŋeɪ","1","数字","wɔŋɛi"],["Okngsh","ɔʊkŋʃ","2","数字","ɔukŋʃ"],["Erar","əɹəɹ","3","数字","əɹəɹ"],["Tujæ","tʌjæ","4","数字","tʌjæ"],["Gngaur","gŋɑuɹ","5","数字","gŋɑuɹ"],["Sirou","siɹɔʊ","6","数字","siɹɔu"],["Servær","səɹvɛɹ","7","数字","səɹvɛɹ"],["Aegdhnt","eɪghdnt","8","数字","ɛighdnt"],["Nairngk","ŋɑɪɹŋk","9","数字","ŋɑiɹŋk"],["Erpaurauf","əɹpɑuɹɑuf","10","数字","əɹpɑuɹɑuf"],["Thirubadhaur","θiɹubʌðɑuɹ","11","数字","θiɹubʌðɑuɹ"],["Ær","əɹ","〇〇個","数字","əɹ"],["Aur","ɑuɹ","〇〇番目","数字","ɑuɹ"],["Tæ","tæ","足す","数字","tæ"],["Ser","səɹ","引く","数字","səɹ"],["Tæn","tæn","掛ける","数字","tæn"],["Serun","səɹæn","割る","数字","səɹæn"],["Wu","wʊ","イコール","数字","wʊ"],["TæSerun","tæsəɹæn","平均","数字","tæsəɹæn"],["Urngdher","uɹŋðəɹ","〇〇分の〇〇（分数）","数字","uɹŋðəɹ"],["Taourir","təɑuɹiɹ","〇〇点〇〇（小数）","数字","təɑuɹiɹ"],["Perseintæ","pəɹseɪntæ","％（割合）","数字","pəɹsɛintæ"],["Jæourtaurng","ʒæɔʊɹtɑuɹŋ","およそ（概数）","数字","ʒæɔuɹtɑuɹŋ"],["Jeralð","jəɹɑlð","〇〇歳","数字","jəɹɑlð"],["Framap","fɹɑmɑp","〇〇位・順位","数字","fɹɑmɑp"],["Framshers","fɹɑmʃəɹs","〇〇番・番号","数字","fɹɑmʃəɹs"],["Auvboguael","ɑuvbɔʊguɑɛl","数字","数字","\ue001bɔuguɑɛl"],["Auvboelkæokerka","ɑuvbɔʊlkæɔkəɹkə","計算・計算機","数字","\ue001bɔulkæɔ\ue000"],["Zurnus","zuɹnɑs","日曜日","時間・日付","zuɹnɑs"],["Lunæs","lunæs","月曜日","時間・日付","lunæs"],["Kapæs","kɑpæs","火曜日","時間・日付","kɑpæs"],["Sazarus","sɑzɑɹəs","水曜日","時間・日付","sɑzɑɹəs"],["Mouhaurus","mɔʊhɑuɹəs","木曜日","時間・日付","mɔuhɑuɹəs"],["Katalæs","kɑtɑlæs","金曜日","時間・日付","kɑtɑlæs"],["Tsathaelus","tsɑθɛləs","土曜日","時間・日付","tsɑθɛləs"],["Lunæn","lunæn","月","時間・日付","lunæn"],["Zurnn","zuɹnɛn","日","時間・日付","zuɹnɛn"],["Waurng","wɑuɹŋ","年","時間・日付","wɑuɹŋ"],["Læourn","læɑuɹn","今","時間・日付","\ue003ɑuɹn"],["Lænaourn","lænɑɑuɹn","一瞬","時間・日付","\ue003nɑɑuɹn"],["Sazarlæ","sɑzɑɹlæ","朝","時間・日付","sɑzɑɹlæ"],["Zurnlæ","zuɹnlæ","昼","時間・日付","zuɹnlæ"],["Mouhaurlæ","mɔʊhɑuɹlæ","夕方","時間・日付","mɔuhɑuɹlæ"],["Lunælæ","lunælæ","夜","時間・日付","lunælæ"],["Katalaelæ","kɑtɑlæɑlæ","真夜中","時間・日付","kɑtɑlæɑlæ"],["Kapælæ","kɑpælæ","正午","時間・日付","kɑpælæ"],["Nazurnlæ","nɑzuɹnlæ","日没","時間・日付","\ue009zuɹnlæ"],["Fizurnlæ","fizuɹnlæ","日の出","時間・日付","\ue006zuɹnlæ"],["Nalæfizurn","nɑlæfizuɹn","週","時間・日付","\ue009\ue003\ue006zuɹn"],["Nahai","nɑhɑɪ","誕生日","時間・日付","\ue009\ue002"],["Nalæfihai","nɑlæfihɑɪ","記念日","時間・日付","\ue009\ue003\ue006\ue002"],["Læhai","læhɑɪ","締切","時間・日付","\ue003\ue002"],["Nalæhai","nɑlæhɑɪ","期限","時間・日付","\ue009\ue003\ue002"],["Læstæsthkerka","læstæθkəɹkə","予定","時間・日付","\ue003\ue004\ue000"],["Nafiauvkerka","nɑfiɑuvkəɹkə","歴史","時間・日付","\ue009\ue006\ue001\ue000"],["Nanosohai","nɑnɔsɔhɑɪ","誕生日","時間・日付","\ue009nɔsɔ\ue002"],["Zurnauvnalæfi","zuɹnɑuvnɑlɑfi","夏","時間・日付","zuɹn\ue001nɑlɑ\ue006"],["Lunæauvnalæfi","lunæɑuvnɑlɑfi","冬","時間・日付","lunæ\ue001nɑlɑ\ue006"],["Mouhaurauvnalæfi","mɔʊhɑuɹɑuvnɑlɑfi","秋","時間・日付","mɔuhɑuɹ\ue001nɑlɑ\ue006"],["Sazarauvnalæfi","sɑzɑɹɑuvnɑlɑfi","春","時間・日付","sɑzɑɹ\ue001nɑlɑ\ue006"],["Naourn","nɑɑuɹn","過去","時間・日付","\ue009ɑuɹn"],["Fiourn","fiɑuɹn","未来","時間・日付","\ue006ɑuɹn"],["Haifi","hɑɪfi","永遠","時間・日付","\ue002\ue006"],["Nalæfi","nɑlæfi","時間","時間・日付","\ue009\ue003\ue006"],["Þi","θi","はい・うん","返事・挨拶","θi"],["Þæ","θeɪ","いいえ・いや","返事・挨拶","\ue00a"],["Toueilt","tʊt","了解","返事・挨拶","tʊt"],["Sayten","seɪtɛn","おはようございます・こんにちは・こんばんは","返事・挨拶","sɛitɛn"],["Saebun","sæbæn","さようなら","返事・挨拶","sæbæn"],["Talkhite","tʌʌkiteɪ","ありがとう","返事・挨拶","tʌʌkitɛi"],["Zurn","zuɹn","太陽","自然","zuɹn"],["Lunæ","lunæ","月","自然","lunæ"],["Kapæ","kɑpæ","火","自然","kɑpæ"],["Sazar","sɑzɑɹ","水","自然","sɑzɑɹ"],["Mouhaur","mɔʊhɑʊɹ","木","自然","mɔuhɑuɹ"],["Katalae","kɑtɑlæ","金","自然","kɑtɑlæ"],["Tsathael","tsɑθɛl","土","自然","tsɑθɛl"],["Sazarn","sɑzɑɹn","川","自然","sɑzɑɹn"],["Tey","teɪ","わたし","代名詞","tɛi"],["Teyn","teɪn","わたしたち","代名詞","tɛin"],["Mey","meɪ","あなた","代名詞","mɛi"],["Meyn","meɪn","あなたたち","代名詞","mɛin"],["Da","ðæ","（みんな以外）","代名詞","ðæ"],["Layn","leɪn","みんな","代名詞","lɛin"],["Nosohai","nɔsɔhɑɪ","場所","概念","\ue008sɔ\ue002"],["Whwængjøy","whwɑŋjɔj","不明","概念","whwɑŋjɔj"],["Whwængjøykerka","whwɑŋjɔjkəɹkə","理不尽","概念","whwɑŋjɔj\ue000"],["Kerkanostæsthkerka","kəɹkɑnɔstæθkəɹkə","諦め","概念","kəɹkɑnɔ\ue004\ue000"],["Leiner","leɪŋəɹ","全部","概念","lɛiŋəɹ"],["Ghairourn","ghɑɪɹɑuɹn","音楽","概念","g\ue002ɹɑuɹn"],["Noauvjaengangkerkatekæthey","nɔɑuvjæŋgɑŋkəɹkətɛkæθeɪ","記憶","概念","\ue008\ue001jæŋgɑŋ\ue000\ue007\ue00a"],["Auv","ɑuv","言葉","概念","\ue001"],["Læstæsthkerkahai","læstæθkəɹkəhɑɪ","規則・約束","概念","\ue003\ue004\ue000\ue002"],["Fiauvkerka","fiɑuvkəɹkə","記録","概念","\ue006\ue001\ue000"],["Nakerka","nɑkəɹkə","習慣・伝統","概念","\ue009\ue000"],["Auvstæsthkerka","ɑuvstæθkəɹkə","生命","概念","\ue001\ue004\ue000"],["Kerkauvstæsthkerka","kəɹkɑuvstæθkəɹkə","意識","概念","kəɹk\ue001\ue004\ue000"],["Noauvstæsthkerka","nɔɑuvstæθkəɹkə","死","概念","\ue008\ue001\ue004\ue000"],["Upkerka","ʊpkəɹkə","感情","概念","ʊp\ue000"],["Haikerkauvstæsthkerka","hɑɪkəɹkɑuvstæθkəɹkə","精神","概念","\ue002kəɹk\ue001\ue004\ue000"],["Noauvjaengangkerkatekætheykerka","nɔɑuvjæŋgɑŋkəɹkətɛkæθeɪkəɹkə","知識","概念","\ue008\ue001jæŋgɑŋ\ue000\ue007\ue00a\ue000"],["Gangupkerka","gɑŋʊpkəɹkə","理解","概念","gɑŋʊp\ue000"],["Auvnopauv","ɑuvnɔpɑuv","言語","概念","\ue001\ue005\ue001"],["Auvnoauvjaengangkerkatekætheynop","ɑuvnɔɑuvjæŋgɑŋkəɹkətɛkæθeɪnɔp","情報","概念","\ue001nɔ\ue001jæŋgɑŋ\ue000\ue007\ue00a\ue005"],["Upkerkauvstæsthkerka","ʊpkəɹkɑuvstæθkəɹkə","意志","概念","ʊpkəɹk\ue001\ue004\ue000"],["Auvgangupkerka","ɑuvgɑŋʊpkəɹkə","感覚","概念","\ue001gɑŋʊp\ue000"],["Auvupkerka","ɑuvʊpkəɹkə","想像","概念","\ue001ʊp\ue000"],["Lauvupkerka","lɑuvʊpkəɹkə","夢","概念","l\ue001ʊp\ue000"],["Kanoðusæosth","kɑnɔðusæɔsθ","希望","概念","kɑnɔðusæɔsθ"],["Nahaiauvnop","nɑhɑɪɑuvnɔp","偶然","概念","\ue009\ue002\ue001\ue005"],["Nahaikerka","nɑhɑɪkəɹkə","原因","概念","\ue009\ue002\ue000"],["Fihaikerka","fihɑɪkəɹkə","結果","概念","\ue006\ue002\ue000"],["Læhaikerka","læhɑɪkəɹkə","理由","概念","\ue003\ue002\ue000"],["Haikerka","hɑɪkəɹkə","目的","概念","\ue002\ue000"],["Whwængjøyhaikerka","whwɑŋjɔjhɑɪkəɹkə","方法","概念","whwɑŋjɔj\ue002\ue000"],["Katalnophaikerka","kɑtɑlnɔphɑɪkəɹkə","価値","概念","kɑtɑl\ue005\ue002\ue000"],["Katalnopkanoðusæosth","kɑtɑlnɔpkɑnɔðusæɔsθ","真実・現実","概念","kɑtɑl\ue005kɑnɔðusæɔsθ"],["Nokatalnopkanoðusæosth","nɔkɑtɑlnɔpkɑnɔðusæɔsθ","嘘","概念","\ue008kɑtɑl\ue005kɑnɔðusæɔsθ"],["Nohaikatalnopkanoðusæosth","nɔhɑɪkɑtɑlnɔpkɑnɔðusæɔsθ","秘密","概念","\ue008\ue002kɑtɑl\ue005kɑnɔðusæɔsθ"],["Jæufkatalnop","jæufkɑtɑlnɔp","自由","概念","jæufkɑtɑl\ue005"],["Haijæufkatalnop","hɑɪjæufkɑtɑlnɔp","責任","概念","\ue002jæufkɑtɑl\ue005"],["Sosahaijæufkatalnop","sɔsɑhɑɪjæufkɑtɑlnɔp","選択","概念","sɔsɑ\ue002jæufkɑtɑl\ue005"],["Haiupkerkauvstæsthkerka","hɑɪʊpkəɹkɑuvstæθkəɹkə","決意","概念","\ue002ʊpkəɹk\ue001\ue004\ue000"],["Hailæstæsthkerkahai","hɑɪlæstæθkəɹkəhɑɪ","信頼","概念","\ue002\ue003\ue004\ue000\ue002"],["Hailæstæsthkerkahainoauvstæsthkerka","hɑɪlæstæθkəɹkəhɑɪnɔɑuvstæθkəɹkə","裏切り","概念","\ue002\ue003\ue004\ue000\ue002nɔ\ue001\ue004\ue000"],["Kerkauvstæsthkerkahaikerkauvstæsthkerkanoauvstæsthkerka","kəɹkɑuvstæθkəɹkɑhɑɪkəɹkɑuvstæθkəɹkɑnɔɑuvstæθkəɹkə","孤独","概念","kəɹk\ue001\ue004kəɹkɑ\ue002kəɹk\ue001\ue004kəɹkɑnɔ\ue001\ue004\ue000"],["Haijæufkatalnophailæstæsthkerkahai","hɑɪjæufkɑtɑlnɔphɑɪlæstæθkəɹkəhɑɪ","絆","概念","\ue002jæufkɑtɑl\ue005\ue002\ue003\ue004\ue000\ue002"],["Haifihaikerkakerkauvstæsthkerkahaikerkauvstæsthkerkanoauvstæsthkerka","hɑɪfihɑɪkəɹkɑkəɹkɑuvstæθkəɹkɑhɑɪkəɹkɑuvstæθkəɹkɑnɔɑuvstæθkəɹkə","孤立","概念","\ue002\ue006\ue002kəɹkɑkəɹk\ue001\ue004kəɹkɑ\ue002kəɹk\ue001\ue004kəɹkɑnɔ\ue001\ue004\ue000"],["Haihaijæufkatalnop","hɑɪhɑɪjæufkɑtɑlnɔp","存在","概念","\ue002\ue002jæufkɑtɑl\ue005"],["Filæna","filænɑ","空間","概念","\ue006\ue003nɑ"],["Haifilænɑ","hɑɪfilænɑ","世界","概念","\ue002\ue006\ue003nɑ"],["Haifihaikerkakerkauvstæsthkerkahaikerkauvstæsthkerkanoauvstæsthkerkahaifilænɑ","hɑɪfihɑɪkəɹkɑkəɹkɑuvstæθkəɹkɑhɑɪkəɹkɑuvstæθkəɹkɑnɔɑuvstæθkəɹkɑhɑɪfilænɑ","宇宙","概念","\ue002\ue006\ue002kəɹkɑkəɹk\ue001\ue004kəɹkɑ\ue002kəɹk\ue001\ue004kəɹkɑnɔ\ue001\ue004kəɹkɑ\ue002\ue006\ue003nɑ"],["Auvnosohi","ɑuvnɔsɔhi","家","人工物","\ue001nɔsɔhi"],["Katalnop","kɑtɑlnɔp","金","人工物","kɑtɑl\ue005"],["Hai","hɑɪ","人","生物","\ue002"],["Jæuf","jæuf","喜","感情","jæuf"],["Somp","sɔʊmp","怒","感情","sɔump"],["Jæsa","jæsɑ","哀","感情","jæsɑ"],["Jæf","jæf","楽","感情","jæf"],["Haur","hɑuɹ","笑","感情","hɑuɹ"],["Howæh","hɔʊwæh","恐","感情","hɔuwæh"],["Jæwæh","jæwæh","驚","感情","jæwæh"],["Jæfuf","jæfuf","好","感情","jæfuf"],["Sosa","sɔsɑ","嫌","感情","sɔsɑ"],["Kanoðusæosth","kɑnɔðusæɔsθ","希望する・期待する","感情","kɑnɔðusæɔsθ"],["Fijæsa","fidʒæsɑ","後悔","感情","\ue006dʒæsɑ"],["Najæsa","nɑdʒæsɑ","絶望","感情","\ue009dʒæsɑ"],["Kanoðusæosomp","kɑnɔðusæɔsɔmp","嫉妬・羨ましい","感情","kɑnɔðusæɔsɔmp"],["Howjæsa","hɔʊdʒæsɑ","不安","感情","hɔudʒæsɑ"],["Whwængjøy","whwɑŋjɔj","戸惑い","感情","whwɑŋjɔj"],["Jæwhjæf","jæwhjæf","安堵","感情","jæwhjæf"],["Kanoðusæososa","kɑnɔðusæɔsɔsɑ","憎悪","感情","kɑnɔðusæɔsɔsɑ"],["Kerkauvstæsthkerkahaikerkauvstæsthkerkanoauvstæsthkerka","kəɹkɑuvstæθkəɹkɑhɑɪkəɹkɑuvstæθkəɹkɑnɔɑuvstæθkəɹkə","孤独","感情","kəɹk\ue001\ue004kəɹkɑ\ue002kəɹk\ue001\ue004kəɹkɑnɔ\ue001\ue004\ue000"],["Talkhite","tʌʌkiteɪ","感謝","感情","tʌʌkitɛi"],["Hojæwæh","hɔdʒæwæh","安心","感情","hɔdʒæwæh"],["Fijæsahaur","fidʒæsɑhɑuɹ","羞恥","感情","\ue006dʒæsɑhɑuɹ"],["Haijæufkatalnopfijæsa","hɑɪjæufkɑtɑlnɔpfidʒæsɑ","後ろめたさ・罪悪感","感情","\ue002jæufkɑtɑl\ue005\ue006dʒæsɑ"],["Auvhowjæsatekætheystæsth","ɑuvhɔʊdʒæsɑtɛkæθeɪstæθ","焦り","感情","\ue001hɔudʒæsɑ\ue007\ue00a\ue004"],["Noauvjaengangkerkatekætheykanoðusæosomp","nɔɑuvjæŋgɑŋkəɹkətɛkæθeɪkɑnɔðusæɔsɔmp","懐かしさ","感情","\ue008\ue001jæŋgɑŋ\ue000\ue007\ue00akɑnɔðusæɔsɔmp"],["Nakanoðusæosomp","nɑkɑnɔðusæɔsɔmp","未練","感情","\ue009kɑnɔðusæɔsɔmp"],["Nokerkauvstæsthkerkahaikerkauvstæsthkerkanoauvstæsthkerka","nɔkəɹkɑuvstæθkəɹkɑhɑɪkəɹkɑuvstæθkəɹkɑnɔɑuvstæθkəɹkə","充足感","感情","\ue008kəɹk\ue001\ue004kəɹkɑ\ue002kəɹk\ue001\ue004kəɹkɑnɔ\ue001\ue004\ue000"],["Auvnophaikerka","ɑuvnɔphɑɪkəɹkə","出会い - 浅(〜3ヶ月)","概念","\ue001\ue005\ue002\ue000"],["Nostæsthkerkafihaikerka","nɔstæθkəɹkəfihɑɪkəɹkə","別れ - 浅(〜3ヶ月)","概念","\ue008\ue004\ue000\ue006\ue002\ue000"],["Auvnopfihaijæufkatalnophailæstæsthkerkahai","ɑuvnɔpfihɑɪjæufkɑtɑlnɔphɑɪlæstæθkəɹkəhɑɪ","出会い - 中(〜5年)","概念","\ue001\ue005\ue006\ue002jæufkɑtɑl\ue005\ue002\ue003\ue004\ue000\ue002"],["Nostæsthkerkanahaijæufkatalnophailæstæsthkerkahai","nɔstæθkəɹkɑnɑhɑɪjæufkɑtɑlnɔphɑɪlæstæθkəɹkəhɑɪ","別れ - 中(〜5年)","概念","\ue008\ue004kəɹkɑnɑ\ue002jæufkɑtɑl\ue005\ue002\ue003\ue004\ue000\ue002"],["Haihaijæufkatalnopjæufhaijæufkatalnophailæstæsthkerkahai","hɑɪhɑɪjæufkɑtɑlnɔpjæufhɑɪjæufkɑtɑlnɔphɑɪlæstæθkəɹkəhɑɪ","出会い - 長(〜20年)","概念","\ue002\ue002jæufkɑtɑl\ue005jæuf\ue002jæufkɑtɑl\ue005\ue002\ue003\ue004\ue000\ue002"],["Haihaijæufkatalnopsosahaijæufkatalnophailæstæsthkerkahai","hɑɪhɑɪjæufkɑtɑlnɔpsɔsɑhɑɪjæufkɑtɑlnɔphɑɪlæstæθkəɹkəhɑɪ","別れ - 長(〜20年)","概念","\ue002\ue002jæufkɑtɑl\ue005sɔsɑ\ue002jæufkɑtɑl\ue005\ue002\ue003\ue004\ue000\ue002"],["Stæsthkerkahainohaifihaikerkakerkauvstæsthkerkahaikerkauvstæsthkerkanoauvstæsthkerkahaijæufkatalnophailæstæsthkerkahai","stæθkəɹkəhɑɪnɔhɑɪfihɑɪkəɹkɑkəɹkɑuvstæθkəɹkɑhɑɪkəɹkɑuvstæθkəɹkɑnɔɑuvstæθkəɹkɑhɑɪjæufkɑtɑlnɔphɑɪlæstæθkəɹkəhɑɪ","出会い - 永(人生で0〜2回)","概念","\ue004\ue000\ue002nɔ\ue002\ue006\ue002kəɹkɑkəɹk\ue001\ue004kəɹkɑ\ue002kəɹk\ue001\ue004kəɹkɑnɔ\ue001\ue004kəɹkɑ\ue002jæufkɑtɑl\ue005\ue002\ue003\ue004\ue000\ue002"],["Nostæsthkerkahaifihaikerkakerkauvstæsthkerkahaikerkauvstæsthkerkanoauvstæsthkerkahaijæufkatalnophailæstæsthkerkahai","nɔstæθkəɹkəhɑɪfihɑɪkəɹkɑkəɹkɑuvstæθkəɹkɑhɑɪkəɹkɑuvstæθkəɹkɑnɔɑuvstæθkəɹkɑhɑɪjæufkɑtɑlnɔphɑɪlæstæθkəɹkəhɑɪ","別れ - 永(人生で0〜2回)","概念","\ue008\ue004\ue000\ue002\ue006\ue002kəɹkɑkəɹk\ue001\ue004kəɹkɑ\ue002kəɹk\ue001\ue004kəɹkɑnɔ\ue001\ue004kəɹkɑ\ue002jæufkɑtɑl\ue005\ue002\ue003\ue004\ue000\ue002"]];
+const DICT_CATS=["動詞","形容詞","数字","時間・日付","返事・挨拶","自然","代名詞","概念","人工物","生物","感情"];
+const KB_STEMS=[["kerka",0xE000],["auv",0xE001],["hai",0xE002],["læ",0xE003],["stæsth",0xE004],["nop",0xE005],["fi",0xE006],["tekæ",0xE007],["no",0xE008],["na",0xE009],["they",0xE00A],["ohm",0x3A9],["Θ",0x398]];
+const KB_PHON_ROWS=[
+ [["θ","th"],["w","w"],["ɛ","e"],["ɹ","r"],["t","t"],["ʌ","u"],["u","u"],["i","i"],["ɔ","o"],["p","p"]],
+ [["ɑ","a"],["s","s"],["d","d"],["f","f"],["g","g"],["h","h"],["j","j"],["k","k"],["l","l"]],
+ [["z","z"],["ʃ","sh"],["ʒ","j"],["v","v"],["b","b"],["n","n"],["m","m"]],
+ [["ð","ð"],["ŋ","ng"],["æ","æ"],["ə","a"],["ʊ","u"]]
+];
+let sfxCtx=null;
+function sfxAc(){try{if(!sfxCtx)sfxCtx=new (window.AudioContext||window.webkitAudioContext)();if(sfxCtx.state==="suspended")sfxCtx.resume();return sfxCtx}catch(_){return null}}
+function sfxTone(f,d,type,v,delay,slide){const ac=sfxAc();if(!ac)return;try{const t0=ac.currentTime+(delay||0),o=ac.createOscillator(),g=ac.createGain();o.type=type||"triangle";o.frequency.setValueAtTime(f,t0);if(slide)o.frequency.exponentialRampToValueAtTime(slide,t0+d);g.gain.setValueAtTime(0.0001,t0);g.gain.exponentialRampToValueAtTime(v||0.06,t0+0.012);g.gain.exponentialRampToValueAtTime(0.0001,t0+d);o.connect(g).connect(ac.destination);o.start(t0);o.stop(t0+d+0.05)}catch(_){}}
+function sfxNoise(d,v,delay,ff){const ac=sfxAc();if(!ac)return;try{const t0=ac.currentTime+(delay||0),len=Math.max(1,(ac.sampleRate*d)|0),buf=ac.createBuffer(1,len,ac.sampleRate),ch=buf.getChannelData(0);for(let i=0;i<len;i++)ch[i]=(Math.random()*2-1)*(1-i/len);const src=ac.createBufferSource();src.buffer=buf;const fl=ac.createBiquadFilter();fl.type="bandpass";fl.frequency.value=ff||2000;fl.Q.value=0.8;const g=ac.createGain();g.gain.value=v||0.1;src.connect(fl).connect(g).connect(ac.destination);src.start(t0)}catch(_){}}
+const SFX={click(){sfxTone(660,0.05,"square",0.035)},card(){sfxNoise(0.07,0.11,0,1700)},chip(){sfxTone(1180,0.05,"square",0.05);sfxTone(1560,0.06,"square",0.045,0.035)},tile(){sfxNoise(0.035,0.14,0,2900);sfxTone(1900,0.03,"square",0.04)},call(){sfxTone(880,0.07,"triangle",0.06);sfxTone(1174,0.09,"triangle",0.06,0.06)},riichi(){[784,988,1174].forEach((f,i)=>sfxTone(f,0.1,"triangle",0.06,i*0.05))},win(){[523,659,784,1046].forEach((f,i)=>sfxTone(f,0.15,"triangle",0.07,i*0.07))},lose(){[392,330,262].forEach((f,i)=>sfxTone(f,0.16,"triangle",0.06,i*0.09))}};
+const app=document.getElementById("app");
+// ---------- 学習アプリ（Duolingo風） ----------
+let studyState=null;
+const DUO_KEY="nougaen-is-duo";
+const DUO_COLORS=["#58cc02","#1cb0f6","#ce82ff","#ff9600","#ff86d0","#00cd9c","#ff4b4b","#ffc800","#7ac70c","#fe5c8a","#2ee6a8"];
+const DUO_HEART_MS=30*60*1000;
+function duoShuffle(a){for(let i=a.length-1;i>0;i--){const j=(Math.random()*(i+1))|0;[a[i],a[j]]=[a[j],a[i]]}return a}
+function duoDayStr(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function duoSave(p){try{localStorage.setItem(DUO_KEY,JSON.stringify(p))}catch(_){}}
+function duoProfile(){
+  let p=null;try{p=JSON.parse(localStorage.getItem(DUO_KEY)||"null")}catch(_){}
+  if(!p||typeof p!=="object"||typeof p.xp!=="number")p={xp:0,gems:0,streak:0,lastDay:"",hearts:5,heartsAt:Date.now(),done:{}};
+  if(p.hearts<5){
+    const gain=Math.floor((Date.now()-(p.heartsAt||Date.now()))/DUO_HEART_MS);
+    if(gain>0){p.hearts=Math.min(5,p.hearts+gain);p.heartsAt=p.hearts>=5?Date.now():(p.heartsAt+gain*DUO_HEART_MS);duoSave(p)}
+  }
+  return p;
+}
+function duoLoseHeart(p){if(p.hearts>=5)p.heartsAt=Date.now();p.hearts=Math.max(0,p.hearts-1);duoSave(p)}
+function duoTouchStreak(p){
+  const now=new Date(),today=duoDayStr(now),yest=duoDayStr(new Date(now.getTime()-86400000));
+  if(p.lastDay===today)return;
+  p.streak=(p.lastDay===yest)?(p.streak||0)+1:1;
+  p.lastDay=today;duoSave(p);
+}
+function duoUnits(){
+  const cats=[];
+  DICT.forEach((e,i)=>{let u=cats.find(x=>x.cat===e[3]);if(!u){u={cat:e[3],words:[]};cats.push(u)}u.words.push(i)});
+  return cats.map(u=>{const lessons=[];for(let k=0;k<u.words.length;k+=8)lessons.push(u.words.slice(k,k+8));return{cat:u.cat,words:u.words,lessons}});
+}
+function duoField(mode,e){return mode==="nu2ja"?e[2]:mode==="ja2nu"?e[4]:e[0]}
+function duoMakeOpts(wi,mode){
+  const ans=duoField(mode,DICT[wi]);
+  const same=DICT.map((e,i)=>i).filter(i=>DICT[i][3]===DICT[wi][3]&&i!==wi);
+  const rest=DICT.map((e,i)=>i).filter(i=>DICT[i][3]!==DICT[wi][3]);
+  duoShuffle(same);duoShuffle(rest);
+  const opts=[wi],seen=new Set([ans]);
+  for(const i of same.concat(rest)){if(opts.length>=4)break;const v=duoField(mode,DICT[i]);if(!seen.has(v)){seen.add(v);opts.push(i)}}
+  return duoShuffle(opts);
+}
+function duoMakeMatch(words){
+  const ws=duoShuffle(words.slice()).slice(0,5);
+  return{type:"match",words:ws,left:duoShuffle(ws.slice()),right:duoShuffle(ws.slice()),selL:null,selR:null,solved:[],err:0,flash:null,retried:false};
+}
+function duoSfx(ok){try{if(ok){sfxTone(988,0.09,"sine",0.07);sfxTone(1319,0.15,"sine",0.07,0.09)}else{sfxTone(233,0.16,"sawtooth",0.045);sfxTone(156,0.2,"sawtooth",0.045,0.1)}}catch(_){}}
+function duoStartLesson(ui,li,practice){
+  const p=duoProfile();
+  if(p.hearts<=0){studyState={screen:"hearts"};render();return}
+  let words;
+  if(practice)words=duoShuffle(DICT.map((e,i)=>i)).slice(0,10);
+  else words=duoUnits()[ui].lessons[li].slice();
+  const modes=["nu2ja","ja2nu","nu2lat"],qs=[];let k=0;
+  while(qs.length<10){
+    const wi=words[k%words.length],mode=modes[k%3];
+    qs.push({type:"mc",w:wi,mode,opts:duoMakeOpts(wi,mode),retried:false});
+    k++;
+    if(qs.length===5&&words.length>=4)qs.push(duoMakeMatch(words));
+  }
+  studyState={screen:"lesson",ui,li,practice:!!practice,queue:qs,qi:0,sel:null,phase:"answer",lastOk:false,firstTry:0,combo:0,maxCombo:0,xp:0};
+  render();
+}
+function duoCur(){return studyState?studyState.queue[studyState.qi]:null}
+function duoCheck(){
+  const s=studyState,q=duoCur();if(!s||!q||q.type!=="mc"||s.phase!=="answer"||s.sel===null)return;
+  const ok=s.sel===q.w,p=duoProfile();
+  s.phase="feedback";s.lastOk=ok;
+  if(ok){s.combo++;s.maxCombo=Math.max(s.maxCombo,s.combo);if(!q.retried){s.firstTry++;s.xp+=2}duoSfx(true)}
+  else{s.combo=0;duoLoseHeart(p);duoSfx(false);if(!q.retried){q.retried=true;s.queue.push(q)}}
+  render();
+}
+function duoContinue(){
+  const s=studyState;if(!s||s.phase!=="feedback")return;
+  const p=duoProfile();
+  s.qi++;s.sel=null;s.phase="answer";
+  if(p.hearts<=0&&s.qi<s.queue.length){studyState={screen:"hearts"};render();return}
+  if(s.qi>=s.queue.length){duoFinish();return}
+  render();
+}
+function duoRespell(ipa){let s=String(ipa||"");
+ const rep=[["əɹ","er"],["j","y"],["d\u0292","j"],["t\u0283","ch"],["a\u028a","ow"],["\u0254\u026a","oy"],["e\u026a","ay"],["o\u028a","oh"],["\u0283","sh"],["\u0292","zh"],["\u014b","ng"],["\u03b8","th"],["\u00f0","th"],["\u0251","ah"],["\u0254","aw"],["\u028c","uh"],["\u0259","uh"],["\u025b","eh"],["\u028a","oo"],["\u025a","er"],["\u025d","er"],["\u0279","r"],["\u00e6","a"],["i","ee"],["u","oo"]];
+ for(const [a,b] of rep)s=s.split(a).join(b);
+ s=s.replace(/([bcdfghklmnpqrstvwxz])a\u026a/g,"$1y").replace(/a\u026a/g,"eye");
+ return s}
+function duoSpeak(wi){try{const e=DICT[wi];if(!e||!("speechSynthesis" in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(duoRespell(e[1]));u.lang="en-US";u.rate=0.85;speechSynthesis.speak(u)}catch(_){}}
+function duoMatchTap(side,wi){
+  const s=studyState,q=duoCur();if(!s||!q||q.type!=="match"||s.phase!=="answer")return;
+  if(q.solved.includes(wi))return;
+  if(side==="L"){q.selL=q.selL===wi?null:wi;if(q.selL!==null)duoSpeak(wi)}else q.selR=q.selR===wi?null:wi;
+  if(q.selL!==null&&q.selR!==null){
+    if(q.selL===q.selR){q.solved.push(q.selL);duoSfx(true)}
+    else{q.err++;q.flash=[q.selL,q.selR];duoSfx(false);setTimeout(()=>{const cq=duoCur();if(cq&&cq.type==="match"){cq.flash=null;if(studyState&&studyState.screen==="lesson")render()}},480)}
+    q.selL=null;q.selR=null;
+    if(q.solved.length>=q.words.length){
+      s.phase="feedback";s.lastOk=q.err===0;
+      if(q.err===0){s.firstTry++;s.xp+=2;s.combo++;s.maxCombo=Math.max(s.maxCombo,s.combo)}else s.combo=0;
+    }
+  }
+  render();
+}
+function duoNextOf(ui,li){
+  const us=duoUnits();
+  if(li+1<us[ui].lessons.length)return[ui,li+1];
+  if(ui+1<us.length)return[ui+1,0];
+  return null;
+}
+function duoFinish(){
+  const s=studyState,p=duoProfile();
+  const perfect=s.firstTry>=10;
+  let xp=s.xp+5+(perfect?5:0),gems=0;
+  if(s.practice){xp=Math.floor(xp/2);if(p.hearts<5){p.hearts++;if(p.hearts>=5)p.heartsAt=Date.now();duoSave(p)}}
+  else{
+    gems=perfect?15:10;
+    const key=String(s.ui);
+    p.done[key]=Math.max(p.done[key]||0,s.li+1);
+  }
+  p.xp+=xp;p.gems+=gems;duoTouchStreak(p);duoSave(p);
+  try{SFX.win()}catch(_){}
+  studyState={screen:"result",xp,gems,acc:Math.round(100*s.firstTry/10),maxCombo:s.maxCombo,perfect,practice:!!s.practice,next:s.practice?null:duoNextOf(s.ui,s.li)};
+  render();
+}
+function duoStartCards(){
+  studyState={screen:"cards",deck:duoShuffle(DICT.map((e,i)=>i)),cardIdx:0,flipped:false};
+  render();
+}
+function duoHeartsHtml(p){
+  let note="";
+  if(p.hearts<5){const mins=Math.max(1,Math.ceil((DUO_HEART_MS-(Date.now()-(p.heartsAt||Date.now())))/60000));note=`<span class="duo-heart-note">${esc(t("duoNextHeart"))} ${mins}${esc(t("duoMin"))}</span>`}
+  return `<span class="duo-stat duo-stat-heart">❤ ${p.hearts}${note}</span>`;
+}
+function duoRenderPath(){
+  const p=duoProfile(),us=duoUnits();
+  let curFound=false;
+  const unitsHtml=us.map((u,ui)=>{
+    const done=p.done[String(ui)]||0;
+    const prevDone=ui===0||(p.done[String(ui-1)]||0)>=us[ui-1].lessons.length;
+    const nodes=u.lessons.map((les,li)=>{
+      const isDone=li<done,isCur=!curFound&&prevDone&&li===done,isLock=!isDone&&!isCur;
+      if(isCur)curFound=true;
+      const off=[0,1,2,1,0,-1,-2,-1][li%8]*26;
+      const inner=isDone?"✓":isLock?"🔒":"★";
+      return `<div class="duo-node-wrap" style="transform:translateX(${off}px)">${isCur?`<span class="duo-bubble">${esc(t("duoStart"))}</span>`:""}<button type="button" class="duo-node ${isDone?"done":isCur?"cur":"lock"}" style="--uc:${DUO_COLORS[ui%DUO_COLORS.length]}" data-duo-lesson="${ui}:${li}" ${isLock?"disabled":""} aria-label="${esc(u.cat)} ${esc(t("duoLesson"))} ${li+1}">${inner}</button></div>`;
+    }).join("");
+    return `<section class="duo-unit"><div class="duo-unit-head" style="background:${DUO_COLORS[ui%DUO_COLORS.length]}"><div class="duo-unit-sub">${esc(t("duoUnit"))} ${ui+1}</div><div class="duo-unit-name">${esc(u.cat)}</div><div class="duo-unit-prog">${done} / ${u.lessons.length} ${esc(t("duoLesson"))}</div></div><div class="duo-nodes">${nodes}</div></section>`;
+  }).join("");
+  return `<div class="duo-wrap"><div class="duo-stats"><span class="duo-stat">🔥 ${p.streak}</span><span class="duo-stat duo-stat-xp">⚡ ${p.xp} XP</span><span class="duo-stat duo-stat-gem">💎 ${p.gems}</span>${duoHeartsHtml(p)}</div><div class="duo-prac duo-prac3"><button type="button" class="duo-prac-btn" data-duo-cards>🃏 ${esc(t("duoCards"))}</button><button type="button" class="duo-prac-btn" data-duo-write>✍️ ${esc(t("duoWrite"))}</button><button type="button" class="duo-prac-btn" data-duo-practice>🎲 ${esc(t("duoPractice"))}<span class="duo-prac-note">${esc(t("duoPracticeNote"))}</span></button></div>${unitsHtml}</div>`;
+}
+function duoRenderLesson(){
+  const s=studyState,q=duoCur(),p=duoProfile();
+  if(!q){studyState={screen:"path"};return duoRenderPath()}
+  const pct=Math.min(100,Math.round(100*s.qi/s.queue.length));
+  const top=`<div class="duo-top"><button type="button" class="duo-quit" data-duo-quit aria-label="✕">✕</button><div class="duo-bar"><div class="duo-bar-fill" style="width:${pct}%"></div></div><span class="duo-stat duo-stat-heart">❤ ${p.hearts}</span></div>`;
+  let body="";
+  if(q.type==="match"){
+    const lt=q.left.map(wi=>`<button type="button" class="duo-mt nu-font ${q.solved.includes(wi)?"done":""} ${q.selL===wi?"sel":""} ${q.flash&&q.flash[0]===wi?"flash":""}" data-duo-ml="${wi}" ${q.solved.includes(wi)?"disabled":""}>${esc(DICT[wi][4])}</button>`).join("");
+    const rt=q.right.map(wi=>`<button type="button" class="duo-mt ${q.solved.includes(wi)?"done":""} ${q.selR===wi?"sel":""} ${q.flash&&q.flash[1]===wi?"flash":""}" data-duo-mr="${wi}" ${q.solved.includes(wi)?"disabled":""}>${esc(DICT[wi][2])}</button>`).join("");
+    body=`<div class="duo-q-label">${esc(t("duoMatch"))}</div><div class="duo-match"><div class="duo-mcol">${lt}</div><div class="duo-mcol">${rt}</div></div>`;
+  }else{
+    const e=DICT[q.w];
+    const label=q.mode==="nu2ja"?t("duoMeanQ"):q.mode==="ja2nu"?t("duoScriptQ"):t("duoReadQ");
+    const word=q.mode==="ja2nu"?`<div class="duo-q-word-ja">${esc(e[2])}</div>`:`<div class="duo-q-word nu-font">${esc(e[4])}</div>${q.mode==="nu2ja"?`<div class="duo-q-read">${esc(e[0])} /${esc(e[1])}/</div>`:""}<button type="button" class="duo-speak" data-duo-speak="${q.w}" aria-label="読み上げ">🔊</button>`;
+    const opts=q.opts.map(wi=>{
+      const oe=DICT[wi];
+      let cls="duo-opt";
+      if(s.phase==="feedback"){if(wi===q.w)cls+=" good";else if(wi===s.sel)cls+=" bad";else cls+=" dim"}
+      else if(s.sel===wi)cls+=" sel";
+      const content=q.mode==="ja2nu"?`<span class="nu-font duo-opt-nu">${esc(oe[4])}</span>`:esc(duoField(q.mode,oe));
+      return `<button type="button" class="${cls}" data-duo-opt="${wi}" ${s.phase==="feedback"?"disabled":""}>${content}</button>`;
+    }).join("");
+    body=`<div class="duo-q-label">${esc(label)}</div>${word}<div class="duo-opts">${opts}</div>`;
+  }
+  let foot="";
+  if(s.phase==="feedback"){
+    const e=q.type==="mc"?DICT[q.w]:null;
+    const detail=e?`<div class="duo-fb-detail"><span class="nu-font">${esc(e[4])}</span> ${esc(e[0])} /${esc(e[1])}/ ・ ${esc(e[2])}<button type="button" class="duo-speak sm" data-duo-speak="${q.w}" aria-label="読み上げ">🔊</button></div>`:"";
+    foot=`<div class="duo-fb ${s.lastOk?"ok":"ng"}"><div class="duo-fb-row"><span class="duo-mascot">🦉</span><div><div class="duo-fb-title">${esc(s.lastOk?t("duoCorrect"):t("duoWrong"))}</div>${s.lastOk?"":`<div class="duo-fb-sub">${esc(t("duoAnswer"))}</div>`}${detail}</div></div><button type="button" class="duo-check ${s.lastOk?"":"ng"}" data-duo-continue>${esc(t("duoContinue"))}</button></div>`;
+  }else if(q.type==="mc"){
+    foot=`<button type="button" class="duo-check" data-duo-check ${s.sel===null?"disabled":""}>${esc(t("duoCheck"))}</button>`;
+  }
+  return `<div class="duo-wrap duo-lesson">${top}${body}${foot}</div>`;
+}
+function duoRenderResult(){
+  const s=studyState;
+  const nextBtn=s.next?`<button type="button" class="duo-check" data-duo-nextlesson="${s.next[0]}:${s.next[1]}">${esc(t("duoNextLesson"))}</button>`:"";
+  return `<div class="duo-wrap duo-result"><div class="duo-mascot-big">🦉</div><h2 class="duo-result-title">${esc(s.perfect?t("duoPerfect"):t("duoComplete"))}</h2><div class="duo-cards"><div class="duo-card xp"><div class="duo-card-label">XP</div><div class="duo-card-val">+${s.xp}</div></div><div class="duo-card acc"><div class="duo-card-label">${esc(t("duoAccuracy"))}</div><div class="duo-card-val">${s.acc}%</div></div><div class="duo-card combo"><div class="duo-card-label">${esc(t("duoCombo"))}</div><div class="duo-card-val">${s.maxCombo}</div></div></div>${s.gems?`<p class="duo-gems">💎 +${s.gems} ${esc(t("duoGems"))}</p>`:""}${nextBtn}<button type="button" class="duo-check ghost" data-duo-path>${esc(t("duoPath"))}</button></div>`;
+}
+function duoRenderHearts(){
+  const p=duoProfile();
+  const mins=Math.max(1,Math.ceil((DUO_HEART_MS-(Date.now()-(p.heartsAt||Date.now())))/60000));
+  return `<div class="duo-wrap duo-result"><div class="duo-mascot-big">💔</div><h2 class="duo-result-title">${esc(t("duoOutTitle"))}</h2><p class="duo-out-text">${esc(t("duoOutText"))}<br>${esc(t("duoNextHeart"))} ${mins}${esc(t("duoMin"))}</p><button type="button" class="duo-check" data-duo-practice>🎲 ${esc(t("duoPractice"))}</button><button type="button" class="duo-check ghost" data-duo-path>${esc(t("duoPath"))}</button></div>`;
+}
+function duoRenderCards(){
+  const s=studyState,e=DICT[s.deck[s.cardIdx]];
+  const body=s.flipped
+    ?`<div class="duo-flash-word nu-font">${esc(e[4])}</div><div class="duo-flash-back">${esc(e[0])} /${esc(e[1])}/<br>${esc(e[2])}</div>`
+    :`<div class="duo-flash-word nu-font">${esc(e[4])}</div><div class="duo-flash-hint">${esc(t("studyTapCard"))}</div>`;
+  return `<div class="duo-wrap"><div class="duo-top"><button type="button" class="duo-quit" data-duo-path aria-label="✕">✕</button><span class="duo-card-count">${s.cardIdx+1} / ${s.deck.length}</span><span class="duo-card-cat">${esc(e[3])}</span></div><button type="button" class="duo-flash" data-duo-flip>${body}</button><button type="button" class="duo-speak" data-duo-speak="${s.deck[s.cardIdx]}" aria-label="読み上げ">🔊</button><div class="duo-card-btns"><button type="button" class="duo-prac-btn" data-duo-cardnav="-1">${esc(t("studyPrev"))}</button><button type="button" class="duo-prac-btn" data-duo-reshuffle>${esc(t("studyShuffle"))}</button><button type="button" class="duo-prac-btn" data-duo-cardnav="1">${esc(t("studyNextCard"))}</button></div></div>`;
+}
+
+// ---------- 書く練習（手書き認識） ----------
+function duoGlyphs(){
+  const gs=[];
+  for(const row of KB_PHON_ROWS)for(const [c,l] of row)gs.push({ch:c,read:c});
+  for(const [n,cp] of KB_STEMS.slice(0,11))gs.push({ch:String.fromCodePoint(cp),read:n});
+  return gs;
+}
+let duoTplCache=null;
+function duoNorm32(srcCanvas){
+  const w=srcCanvas.width,h=srcCanvas.height;
+  const ctx=srcCanvas.getContext("2d",{willReadFrequently:true});
+  const img=ctx.getImageData(0,0,w,h).data;
+  let x0=w,y0=h,x1=-1,y1=-1;
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){if(img[(y*w+x)*4+3]>40){if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y}}
+  if(x1<0)return null;
+  const bw=x1-x0+1,bh=y1-y0+1,scale=Math.min(46/bw,46/bh);
+  const off=document.createElement("canvas");off.width=48;off.height=48;
+  const octx=off.getContext("2d",{willReadFrequently:true});
+  octx.imageSmoothingEnabled=true;
+  octx.drawImage(srcCanvas,x0,y0,bw,bh,(48-bw*scale)/2,(48-bh*scale)/2,bw*scale,bh*scale);
+  const d=octx.getImageData(0,0,48,48).data,out=new Uint8Array(2304);
+  for(let i=0;i<2304;i++)out[i]=d[i*4+3]>90?1:0;
+  return out;
+}
+function duoTemplates(){
+  if(duoTplCache)return duoTplCache;
+  duoTplCache=duoGlyphs().map(g=>{
+    const c=document.createElement("canvas");c.width=160;c.height=160;
+    const ctx=c.getContext("2d");
+    ctx.font='120px "Nougaen"';ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillStyle="#000";
+    ctx.fillText(g.ch,80,84);
+    return {g,bits:duoNorm32(c)};
+  }).filter(x=>x.bits);
+  return duoTplCache;
+}
+function duoDice(a,b,dx,dy){
+  let inter=0,na=0,nb=0;
+  for(let y=0;y<48;y++)for(let x=0;x<48;x++){
+    const va=a[y*48+x];if(va)na++;
+    const bx=x+dx,by=y+dy;
+    const vb=(bx>=0&&bx<48&&by>=0&&by<48)?b[by*48+bx]:0;
+    if(vb)nb++;
+    if(va&&vb)inter++;
+  }
+  return (na+nb)?2*inter/(na+nb):0;
+}
+function duoRecognize(canvas){
+  const bits=duoNorm32(canvas);
+  if(!bits)return null;
+  const scored=duoTemplates().map(tp=>{
+    let best=0;
+    for(const dy of[-1,0,1])for(const dx of[-1,0,1])best=Math.max(best,duoDice(bits,tp.bits,dx,dy));
+    return {g:tp.g,score:best};
+  }).sort((a,b)=>b.score-a.score);
+  return scored.slice(0,3);
+}
+function duoStartWrite(free){
+  if(document.fonts)document.fonts.load('120px "Nougaen"',duoGlyphs().map(g=>g.ch).join("")).then(()=>{duoTplCache=null}).catch(()=>{});
+  const gs=duoGlyphs();
+  studyState={screen:"write",free:!!free,target:gs[(Math.random()*gs.length)|0],hint:false,result:null,selWord:null,combo:0,total:0,correct:0};
+  render();
+}
+function duoWriteNext(){
+  const s=studyState;if(!s)return;
+  const gs=duoGlyphs();
+  s.target=gs[(Math.random()*gs.length)|0];s.hint=false;s.result=null;s.selWord=null;
+  render();
+}
+function duoWriteBind(){
+  const cv=document.getElementById("duoWriteCanvas");
+  if(!cv||cv._bound)return;cv._bound=true;
+  const ctx=cv.getContext("2d");
+  ctx.lineWidth=16;ctx.lineCap="round";ctx.lineJoin="round";ctx.strokeStyle="#3c3c3c";
+  let drawing=false,last=null;
+  const pos=e=>{const r=cv.getBoundingClientRect();return [(e.clientX-r.left)*cv.width/r.width,(e.clientY-r.top)*cv.height/r.height]};
+  cv.addEventListener("pointerdown",e=>{e.preventDefault();cv.setPointerCapture(e.pointerId);drawing=true;last=pos(e);ctx.beginPath();ctx.moveTo(last[0],last[1]);ctx.lineTo(last[0]+0.1,last[1]+0.1);ctx.stroke()});
+  cv.addEventListener("pointermove",e=>{if(!drawing)return;const p=pos(e);ctx.beginPath();ctx.moveTo(last[0],last[1]);ctx.lineTo(p[0],p[1]);ctx.stroke();last=p});
+  const end=()=>{drawing=false};
+  cv.addEventListener("pointerup",end);cv.addEventListener("pointercancel",end);
+}
+function duoWriteCheck(){
+  const s=studyState,cv=document.getElementById("duoWriteCanvas");
+  if(!s||!cv)return;
+  if(document.fonts&&!document.fonts.check('120px "Nougaen"')){document.fonts.load('120px "Nougaen"').then(()=>{duoTplCache=null;duoWriteCheck()});return}
+  const res=duoRecognize(cv);
+  if(!res)return;
+  s.result=res;s.selWord=res[0].g.ch;
+  if(!s.free){
+    s.total++;
+    const ok=res[0].g.ch===s.target.ch;
+    if(ok){s.correct++;s.combo++;const p=duoProfile();p.xp+=2;duoTouchStreak(p);duoSave(p);duoSfx(true)}
+    else{s.combo=0;duoSfx(false)}
+  }else duoSfx(true);
+  render();
+}
+function duoRenderWrite(){
+  const s=studyState;
+  const prompt=s.free?esc(t("duoWriteFreeQ")):esc(t("duoWriteQ"));
+  const read=s.free?"":`<div class="duo-write-prompt">${esc(s.target.read)}</div>`;
+  const hintG=s.hint?`<div class="duo-write-hintg nu-font">${esc(s.target.ch)}</div>`:"";
+  let resultHtml="";
+  if(s.result){
+    const ok=!s.free&&s.result[0].g.ch===s.target.ch;
+    const cands=s.result.map((r,i)=>`<button type="button" class="duo-write-cand ${i===0?"top":""}" data-duo-wcand="${esc(r.g.ch)}"><span class="g nu-font">${esc(r.g.ch)}</span><span class="r">${esc(r.g.read)}</span><span class="sc">${Math.round(r.score*100)}%</span></button>`).join("");
+    const words=DICT.filter(e=>e[4].startsWith(s.selWord||"")).slice(0,5);
+    const wordsHtml=words.length?`<div class="duo-write-words"><b>${esc(t("duoWriteWords"))}</b><br>${words.map(e=>`<span class="nu-font">${esc(e[4])}</span> ${esc(e[0])}・${esc(e[2])}`).join("<br>")}</div>`:"";
+    const fb=s.free?"":`<div class="duo-fb ${ok?"ok":"ng"}" style="max-width:340px;margin:14px auto 0"><div class="duo-fb-row"><span class="duo-mascot">🦉</span><div><div class="duo-fb-title">${esc(ok?t("duoCorrect"):t("duoWrong"))}</div>${ok?"":`<div class="duo-fb-detail"><span class="nu-font">${esc(s.target.ch)}</span> ${esc(s.target.read)}</div>`}</div></div></div>`;
+    resultHtml=`${fb}<div class="duo-write-cands">${cands}</div>${wordsHtml}<div style="max-width:340px;margin:14px auto 0"><button type="button" class="duo-check" data-duo-wnext>${esc(t("duoWriteNext"))}</button></div>`;
+  }
+  const stats=s.free?"":`<span class="duo-card-count">${s.correct} / ${s.total}</span><span class="duo-card-cat">🔥 ${s.combo}</span>`;
+  return `<div class="duo-wrap"><div class="duo-top"><button type="button" class="duo-quit" data-duo-path aria-label="✕">✕</button>${stats}<span style="margin-left:auto"></span><button type="button" class="duo-prac-btn" style="padding:8px 14px" data-duo-wfree>${esc(s.free?t("duoWrite"):t("duoWriteFree"))}</button></div><div class="duo-q-label" style="text-align:center">${prompt}</div>${read}<div class="duo-write-board">${hintG}<canvas class="duo-write-canvas" id="duoWriteCanvas" width="640" height="640"></canvas></div><div class="duo-write-btns"><button type="button" class="duo-prac-btn" data-duo-wclear>${esc(t("duoWriteClear"))}</button>${s.free?"":`<button type="button" class="duo-prac-btn" data-duo-whint>${esc(t("duoWriteHint"))}</button>`}<button type="button" class="duo-prac-btn" data-duo-wcheck style="border-color:#58cc02;color:#58a700">${esc(t("duoWriteCheck"))}</button></div>${resultHtml}</div>`;
+}
+function renderStudy(){
+  if(!studyState)studyState={screen:"path"};
+  const s=studyState;
+  if(s.screen==="lesson")return duoRenderLesson();
+  if(s.screen==="result")return duoRenderResult();
+  if(s.screen==="hearts")return duoRenderHearts();
+  if(s.screen==="cards")return duoRenderCards();
+  if(s.screen==="write")return duoRenderWrite();
+  return duoRenderPath();
+}
+app.addEventListener("click",event=>{
+  const L=event.target.closest("[data-duo-lesson]");
+  if(L){const pr=L.dataset.duoLesson.split(":").map(Number);duoStartLesson(pr[0],pr[1],false);return}
+  if(event.target.closest("[data-duo-practice]")){duoStartLesson(-1,0,true);return}
+  if(event.target.closest("[data-duo-cards]")){duoStartCards();return}
+  if(event.target.closest("[data-duo-write]")){duoStartWrite(false);return}
+  if(event.target.closest("[data-duo-wfree]")&&studyState){duoStartWrite(!studyState.free);return}
+  if(event.target.closest("[data-duo-whint]")&&studyState){studyState.hint=!studyState.hint;render();return}
+  if(event.target.closest("[data-duo-wclear]")){const cv=document.getElementById("duoWriteCanvas");if(cv)cv.getContext("2d").clearRect(0,0,cv.width,cv.height);return}
+  if(event.target.closest("[data-duo-wcheck]")){duoWriteCheck();return}
+  if(event.target.closest("[data-duo-wnext]")){duoWriteNext();return}
+  const WC=event.target.closest("[data-duo-wcand]");
+  if(WC&&studyState){studyState.selWord=WC.dataset.duoWcand;render();return}
+  
+  const SP=event.target.closest("[data-duo-speak]");
+  if(SP){duoSpeak(Number(SP.dataset.duoSpeak));return}
+  const O=event.target.closest("[data-duo-opt]");
+  if(O&&studyState&&studyState.phase==="answer"){studyState.sel=Number(O.dataset.duoOpt);render();return}
+  if(event.target.closest("[data-duo-check]")){duoCheck();return}
+  if(event.target.closest("[data-duo-continue]")){duoContinue();return}
+  const ML=event.target.closest("[data-duo-ml]");
+  if(ML){duoMatchTap("L",Number(ML.dataset.duoMl));return}
+  const MR=event.target.closest("[data-duo-mr]");
+  if(MR){duoMatchTap("R",Number(MR.dataset.duoMr));return}
+  if(event.target.closest("[data-duo-quit]")){studyState={screen:"path"};render();return}
+  if(event.target.closest("[data-duo-path]")){studyState={screen:"path"};render();return}
+  const NX=event.target.closest("[data-duo-nextlesson]");
+  if(NX){const pr=NX.dataset.duoNextlesson.split(":").map(Number);duoStartLesson(pr[0],pr[1],false);return}
+  if(event.target.closest("[data-duo-flip]")&&studyState){studyState.flipped=!studyState.flipped;render();return}
+  if(event.target.closest("[data-duo-reshuffle]")){duoStartCards();return}
+  const CN=event.target.closest("[data-duo-cardnav]");
+  if(CN&&studyState&&studyState.deck){const d=Number(CN.dataset.duoCardnav);studyState.cardIdx=(studyState.cardIdx+d+studyState.deck.length)%studyState.deck.length;studyState.flipped=false;render();return}
+});
+function render(){app.innerHTML=renderStudy();try{duoWriteBind()}catch(_){}}
+render();
+</script>
+</body>
+</html>
